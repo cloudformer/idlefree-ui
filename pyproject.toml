@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "idlefree-ui"
+version = "0.1.0"
+description = "The IdleFree console shell, one shared copy: the shared CSS (colors, controls, panels, tables, dialogs, status bar) the IdleFree web consoles share."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Frank Zhang" }]
+keywords = ["serverless", "aws", "lambda", "css", "ui", "console", "idlefree"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/cloudformer/idlefree-ui"
+IdleFree = "https://cloudformer.github.io/"
+Repository = "https://github.com/cloudformer/idlefree-ui"
+Changelog = "https://github.com/cloudformer/idlefree-ui/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+packages = ["idlefree_ui"]
+
+[tool.setuptools.package-data]
+"idlefree_ui" = ["console.css"]
